@@ -1,1 +1,1 @@
-# taras-pavlenko
+# Taras Pavlenko — Frontend / FinTech Engineer
